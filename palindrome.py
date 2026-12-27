@@ -7,7 +7,7 @@ def main():
     cleanword = word.replace(" ", "")
     cleanword = cleanword.lower()
 
-    # Passes through the sanitized text into a slice command that reads the characters backwards and stores them into a new variable
+    # Passes through the sanitized text into a slice command that steps through the characters backwards and stores them into a new variable
     revword = cleanword[::-1]
     
     def palindrome():
