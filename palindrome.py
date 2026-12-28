@@ -40,3 +40,5 @@ def main():
         phrasecheck()
     else:
         palindrome()
+
+main()
