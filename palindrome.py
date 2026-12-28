@@ -23,7 +23,12 @@ def main():
 
     # Creates a loop that runs until a valid response is received. 
     while True:
-        action = int(input("What would you like to do? \n1) Check phrase length\n2) Check palindrome status\n" ))
+        action = input("What would you like to do? \n1) Check phrase length\n2) Check palindrome status\n" ))
+        try:
+            action = int(action)
+        except ValueError:
+            print("Invalid Response. Please enter 1 or 2")
+            continue
         if action > 2 or action < 1:
             print("Invalid Response. Please enter 1 or 2")
             continue
@@ -35,5 +40,3 @@ def main():
         phrasecheck()
     else:
         palindrome()
-
-main()
