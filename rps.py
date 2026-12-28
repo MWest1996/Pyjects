@@ -77,7 +77,7 @@ def main():
                 repeat = input(f"{user_name} = {user_score}\nCPU = {comp_score}\nTies = {ties}\nPlay again? ")
                 repeat = repeat.lower()
                 if repeat not in ('yes', 'no'):
-                    print("Please enter a valid response")
+                    print("Please enter a valid response (Yes or No)")
                     continue
                 elif repeat == "yes":
                     break
