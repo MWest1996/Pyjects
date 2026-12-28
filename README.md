@@ -8,3 +8,12 @@ This repository is basically just storage for any small Python scripts I make. M
   - RPS:
     - A repeatable Rock, Paper, Scissors script vs the CPU
     - Provided practice with importing python modules, as well as using While loops for text validation   
+
+12/27/26:
+- Added Blackjack and 99 Bottles
+  - 99 Bottles:
+    - Automates the retelling of the song "99 Bottles of Beer" using while loops
+    - Provided practice on while loops
+  - Blackjack:
+    - A single player game of blackjack
+    - Provided practice with list manipulation, if/else statements based on mathematical equations
