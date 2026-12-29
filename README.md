@@ -17,3 +17,11 @@ This repository is basically just storage for any small Python scripts I make. M
   - Blackjack:
     - A single player game of blackjack
     - Provided practice with list manipulation, if/else statements based on mathematical equations
+
+12/28/26:
+- Added High-Low and Magic 8Ball
+   - 8 Ball:
+     - Acts like a magic 8 ball, you can ask it a question and it will reply with a response from a list of 20 provided responses.
+   - High Low:
+     - A guessing game to guess a number between 0 and 100.
+     - Provided practice with the random module, along with input sanitization.
